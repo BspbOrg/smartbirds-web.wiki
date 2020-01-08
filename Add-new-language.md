@@ -1,2 +1,3 @@
  - Define the new language in config/languages.js
  - Add json file with translations in i18n folder
+ - Load json file in client/configs/i18n.js when ENV is 'production'
