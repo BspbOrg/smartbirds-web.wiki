@@ -1,1 +1,2 @@
  - Define the new language in config/languages.js
+ - Add json file with translations in i18n folder
